@@ -8,6 +8,11 @@ jobs:
   demo:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout code
+        uses: action/checkout@v7
+
+      - run: ls -la
+
       - name: Print message job1
         run: echo "Hello, world!"
   
