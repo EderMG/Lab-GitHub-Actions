@@ -18,6 +18,9 @@ jobs:
 
       - name: Print message job1
         run: echo "Hello, world!"
+
+      - name: Echo file
+        run: cat hello.txt
   
   job2:
     needs: [job1]
