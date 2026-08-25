@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: action/checkout@v7.0.1
+        uses: actions/checkout@v5
 
       - run: ls -la
 
