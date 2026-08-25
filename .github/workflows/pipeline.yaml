@@ -3,9 +3,12 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    branches:
+      - main
 
 jobs:
-  demo:
+  job1:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
@@ -17,6 +20,7 @@ jobs:
         run: echo "Hello, world!"
   
   job2:
+    needs: [job1]
     runs-on: ubuntu-latest
     steps:
       - name: Print messaje job2
